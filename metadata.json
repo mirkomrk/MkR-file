@@ -1,0 +1,6 @@
+{
+  "name": "MrK-File",
+  "description": "File manager Android nativo per memoria locale e server personale Debian",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

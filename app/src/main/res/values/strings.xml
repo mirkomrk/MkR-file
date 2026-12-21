@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">MrK-File</string>
+    <string name="nav_local_files">File locali</string>
+    <string name="nav_favorites">Preferiti</string>
+    <string name="nav_settings">Impostazioni</string>
+
+    <string name="storage_internal">Memoria interna</string>
+    <string name="storage_external">Scheda SD / Esterna</string>
+    <string name="storage_app_sandbox">Cartella app</string>
+
+    <string name="action_add">Aggiungi</string>
+    <string name="action_search">Cerca</string>
+    <string name="action_sort">Ordina</string>
+    <string name="action_view_mode">Cambia vista</string>
+    <string name="action_new_folder">Nuova cartella</string>
+    <string name="action_new_file">Nuovo file</string>
+    <string name="action_open">Apri</string>
+    <string name="action_preview">Anteprima</string>
+    <string name="action_copy">Copia</string>
+    <string name="action_cut">Taglia</string>
+    <string name="action_paste">Incolla</string>
+    <string name="action_move">Sposta</string>
+    <string name="action_rename">Rinomina</string>
+    <string name="action_delete">Elimina</string>
+    <string name="action_share">Condividi</string>
+    <string name="action_info">Informazioni</string>
+    <string name="action_add_favorite">Aggiungi ai preferiti</string>
+    <string name="action_remove_favorite">Rimuovi dai preferiti</string>
+    <string name="action_select_all">Seleziona tutto</string>
+    <string name="action_cancel">Annulla</string>
+    <string name="action_confirm">Conferma</string>
+    <string name="action_close">Chiudi</string>
+    <string name="action_refresh">Aggiorna</string>
+    <string name="action_go_up">Cartella superiore</string>
+    <string name="action_open_external">Apri con altra app</string>
+
+    <string name="permission_banner_title">Accesso completo ai file necessario</string>
+    <string name="permission_banner_desc">Consenti l\'accesso alla memoria del dispositivo per esplorare, copiare e gestire file e cartelle locali.</string>
+    <string name="permission_grant_button">Concedi permesso</string>
+    <string name="permission_granted">Attivo</string>
+    <string name="permission_missing">Non concesso</string>
+
+    <string name="search_placeholder">Cerca file o cartelle…</string>
+    <string name="empty_folder_title">Cartella vuota</string>
+    <string name="empty_folder_subtitle">Usa il pulsante + per creare una nuova cartella o file.</string>
+    <string name="empty_search_title">Nessun risultato</string>
+    <string name="empty_search_subtitle">Nessun elemento corrisponde alla ricerca corrente.</string>
+    <string name="empty_favorites_title">Nessun preferito salvato</string>
+    <string name="empty_favorites_subtitle">Aggiungi una cartella dal menu contestuale per raggiungerla rapidamente.</string>
+
+    <string name="dialog_new_folder_title">Nuova cartella</string>
+    <string name="dialog_new_file_title">Nuovo file di testo</string>
+    <string name="dialog_rename_title">Rinomina elemento</string>
+    <string name="dialog_name_label">Nome</string>
+    <string name="dialog_delete_title">Conferma eliminazione</string>
+    <string name="dialog_delete_single">Eliminare definitivamente \"%1$s\"?</string>
+    <string name="dialog_delete_multiple">Eliminare definitivamente %1$d elementi selezionati?</string>
+    <string name="dialog_conflict_title">Elemento già esistente</string>
+    <string name="dialog_conflict_message">Nella destinazione esiste già un elemento chiamato \"%1$s\". Come vuoi procedere?</string>
+    <string name="conflict_overwrite">Sovrascrivi</string>
+    <string name="conflict_auto_rename">Mantieni entrambi</string>
+    <string name="conflict_skip">Salta</string>
+
+    <string name="settings_section_appearance">Aspetto</string>
+    <string name="settings_section_explorer">Esploratore file</string>
+    <string name="settings_section_storage">Archiviazione e cache</string>
+    <string name="settings_section_about">Informazioni app</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_view_mode">Visualizzazione</string>
+    <string name="settings_icon_size">Dimensione icone</string>
+    <string name="settings_default_sort">Ordinamento predefinito</string>
+    <string name="settings_show_hidden">Mostra file nascosti</string>
+    <string name="settings_confirm_delete">Conferma prima di eliminare</string>
+    <string name="settings_clear_cache">Svuota cache temporanea</string>
+    <string name="settings_storage_permission">Permesso memoria dispositivo</string>
+    <string name="settings_app_version">Versione app</string>
+    <string name="settings_app_phase">Fase attiva: Fase 1 (File locali)</string>
+
+    <string name="preview_unsupported">Anteprima integrata non disponibile per questo formato (%1$s).</string>
+</resources>
